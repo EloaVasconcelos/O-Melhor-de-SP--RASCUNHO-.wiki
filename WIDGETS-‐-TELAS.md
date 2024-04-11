@@ -96,7 +96,9 @@ Código:
 <br><br> 
 
 REFERÊNCIAS 
-https://api.flutter.dev/flutter/widgets/ImageIcon/ImageIcon.html
-https://capsistema.com.br/index.php/2023/07/02/como-definir-a-imagem-de-fundo-no-flutter/
-https://www.macoratti.net/19/11/flut_card1.htm
-https://docs.flutter.dev/
+>
+     https://api.flutter.dev/flutter/widgets/ImageIcon/ImageIcon.html
+     https://capsistema.com.br/index.php/2023/07/02/como-definir-a-imagem-de-fundo-no-flutter/
+     https://www.macoratti.net/19/11/flut_card1.htm
+     https://docs.flutter.dev/
+>
