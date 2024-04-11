@@ -30,6 +30,15 @@ Código:
           width: double.infinity,
         ), 
 
+Decorator para background:
+
+      Decorator(
+         'assets/background.jpg',
+          fit: BoxFit.cover,
+          height: double.infinity,
+          width: double.infinity,
+        ),
+
 > 
 
 
@@ -84,8 +93,10 @@ Código:
 > Image.asset('images/coxinha.png')
 
 
+<br><br> 
 
 REFERÊNCIAS 
 https://api.flutter.dev/flutter/widgets/ImageIcon/ImageIcon.html
 https://capsistema.com.br/index.php/2023/07/02/como-definir-a-imagem-de-fundo-no-flutter/
 https://www.macoratti.net/19/11/flut_card1.htm
+https://docs.flutter.dev/
