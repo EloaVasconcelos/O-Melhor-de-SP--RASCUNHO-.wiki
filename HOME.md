@@ -3,4 +3,4 @@
 - Descrição detalhada 
 - Indicação de Telas
 - Versão Mínima da aplicação 
-
+- Lista Widgets
