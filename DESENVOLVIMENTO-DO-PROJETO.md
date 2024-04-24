@@ -1,0 +1,2 @@
+Na construção desse aplicativo, a princípio, levou-se em consideração, as telas de apresentação. 
+De acordo com o protótipo, foram desenvolvidas as telas inicial, menu e restaurantes, contendo por agora, a parte base do nosso aplicativo.
